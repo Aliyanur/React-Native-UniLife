@@ -7,7 +7,7 @@ const AppContext = createContext(null);
 const initialState = { hydrated: false, tasks: INITIAL_TASKS, favoriteMovies: [], favoriteQuotes: [], profile: { name: 'Nurai', major: 'Business Administration', year: '3rd year', email: 'alex.morgan@university.edu', avatar: null }, theme: { mode: 'light' }, preferences: { notifications: false } };
 export function reducer(state, action) {
   switch (action.type) {
-    case 'HYDRATE': return { ...initialState, ...action.payload, hydrated: true };
+    case 'HYDRATE': return { ...initialState, ...action.payload, profile: { ...initialState.profile, ...action.payload.profile, name: 'Nurai' }, hydrated: true };
     case 'TASK_ADD': return { ...state, tasks: [action.task, ...state.tasks] };
     case 'TASK_UPDATE': return { ...state, tasks: state.tasks.map(task => task.id === action.task.id ? action.task : task) };
     case 'TASK_DELETE': return { ...state, tasks: state.tasks.filter(task => task.id !== action.id) };
