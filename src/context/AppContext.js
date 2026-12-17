@@ -4,10 +4,10 @@ import { INITIAL_TASKS, QUOTES, STORAGE_KEY } from '../utils/constants';
 import { validateTask } from '../utils/validation';
 
 const AppContext = createContext(null);
-const initialState = { hydrated: false, tasks: INITIAL_TASKS, favoriteMovies: [], favoriteQuotes: [], profile: { name: 'Nurai', major: 'Business Administration', year: '3rd year', email: 'alex.morgan@university.edu', avatar: null }, theme: { mode: 'light' }, preferences: { notifications: false } };
+const initialState = { hydrated: false, tasks: INITIAL_TASKS, favoriteMovies: [], favoriteQuotes: [], profile: { name: 'Nurai', major: 'Business Administration', year: '3rd year', email: 'nuray@university.edu', avatar: null }, theme: { mode: 'light' }, preferences: { notifications: false } };
 export function reducer(state, action) {
   switch (action.type) {
-    case 'HYDRATE': return { ...initialState, ...action.payload, hydrated: true };
+    case 'HYDRATE': return { ...initialState, ...action.payload, profile: { ...initialState.profile, ...action.payload.profile, name: 'Nurai', email: 'nuray@university.edu' }, hydrated: true };
     case 'TASK_ADD': return { ...state, tasks: [action.task, ...state.tasks] };
     case 'TASK_UPDATE': return { ...state, tasks: state.tasks.map(task => task.id === action.task.id ? action.task : task) };
     case 'TASK_DELETE': return { ...state, tasks: state.tasks.filter(task => task.id !== action.id) };
@@ -17,7 +17,7 @@ export function reducer(state, action) {
     case 'PROFILE_UPDATE': return { ...state, profile: { ...state.profile, ...action.profile } };
     case 'THEME_SET': return { ...state, theme: { mode: action.mode } };
     case 'PREFERENCE_SET': return { ...state, preferences: { ...state.preferences, [action.key]: action.value } };
-    case 'RESET': return { ...initialState, tasks: [], profile: { name: 'Student', major: '', year: '', email: '', avatar: null }, hydrated: true };
+    case 'RESET': return { ...initialState, tasks: [], profile: { ...initialState.profile, major: '', year: '', avatar: null }, hydrated: true };
     default: return state;
   }
 }
