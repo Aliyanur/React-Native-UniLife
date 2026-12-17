@@ -37,7 +37,7 @@ npm install
 npm start
 ```
 
-Scan the QR code with Expo Go, or run `npm run ios` / `npm run android` with the corresponding simulator/device tooling installed. The project targets iOS and Android; the `web` script is available only for Expo tooling and is not the intended product platform.
+Scan the QR code with Expo Go, or run `npm run ios` / `npm run android` with the corresponding simulator/device tooling installed. To preview the same React Native screens in a browser, run `npm run web`. The capstone app remains an Expo React Native project for iOS and Android.
 
 ## Movie API configuration
 
