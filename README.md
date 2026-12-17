@@ -66,6 +66,12 @@ npx eas-cli@latest build --platform all --profile production
 
 First install EAS CLI, sign in, and configure the Expo project. For store submissions, complete the Apple/Google developer account setup and review each store's required metadata and privacy disclosures. The app does not schedule local or push notifications yet; the reminders switch records a preference only.
 
+## Free browser link (GitHub Pages)
+
+The repository is public, so its static Expo web build can be hosted on GitHub Pages at no hosting cost. The workflow in `.github/workflows/deploy-pages.yml` exports the same React Native screens and deploys on every push to `main`. The expected site URL is `https://aliyanur.github.io/React-Native-UniLife/` after the first successful deployment.
+
+One-time repository setup: open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. After that, pushes to `main` deploy automatically; check **Actions** for the build/deploy result. The app uses the `/React-Native-UniLife` asset base path required by the project Pages URL. GitHub Pages on GitHub Free is available for public repositories; this does not provide an always-on native iOS/Android app server.
+
 ## Project structure
 
 ```text

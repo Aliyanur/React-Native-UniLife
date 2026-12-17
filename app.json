@@ -18,7 +18,11 @@
       }
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "output": "static"
+    },
+    "experiments": {
+      "baseUrl": "/React-Native-UniLife"
     },
     "plugins": ["expo-router", "expo-sharing", ["expo-image-picker", { "photosPermission": "Choose a photo for your UniLife profile avatar.", "microphonePermission": false }]]
   }
