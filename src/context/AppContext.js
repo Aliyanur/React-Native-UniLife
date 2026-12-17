@@ -4,7 +4,7 @@ import { INITIAL_TASKS, QUOTES, STORAGE_KEY } from '../utils/constants';
 import { validateTask } from '../utils/validation';
 
 const AppContext = createContext(null);
-const initialState = { hydrated: false, tasks: INITIAL_TASKS, favoriteMovies: [], favoriteQuotes: [], profile: { name: 'Alex Morgan', major: 'Business Administration', year: '3rd year', email: 'alex.morgan@university.edu', avatar: null }, theme: { mode: 'light' }, preferences: { notifications: false } };
+const initialState = { hydrated: false, tasks: INITIAL_TASKS, favoriteMovies: [], favoriteQuotes: [], profile: { name: 'Nurai', major: 'Business Administration', year: '3rd year', email: 'alex.morgan@university.edu', avatar: null }, theme: { mode: 'light' }, preferences: { notifications: false } };
 export function reducer(state, action) {
   switch (action.type) {
     case 'HYDRATE': return { ...initialState, ...action.payload, hydrated: true };
