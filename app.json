@@ -24,6 +24,17 @@
     "experiments": {
       "baseUrl": "/React-Native-UniLife"
     },
-    "plugins": ["expo-router", "expo-sharing", ["expo-image-picker", { "photosPermission": "Choose a photo for your UniLife profile avatar.", "microphonePermission": false }]]
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a photo for your UniLife profile avatar.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-asset"
+    ]
   }
 }
