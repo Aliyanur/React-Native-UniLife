@@ -1,6 +1,6 @@
 # UniLife Student App
 
-UniLife is a React Native app I made for my capstone at Almaty Management University. It help students keep track of tasks, find movies, save quotes and play tic-tac-toe when they need a small break.
+UniLife is a React Native app we made for our capstone at Almaty Management University. It help students keep track of tasks, find movies, save quotes and play tic-tac-toe when they need a small break.
 
 ## Main features
 
